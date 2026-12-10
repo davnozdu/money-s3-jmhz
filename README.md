@@ -1,5 +1,7 @@
 # money-s3-jmhz
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 Převodník **Jednotného měsíčního hlášení zaměstnavatele (JMHZ)** z tiskové sestavy
 programu **Money S3** do XML souboru pro ePortál ČSSZ.
 
@@ -109,3 +111,13 @@ projektu vložíte skutečné PDF tisky, testy je použijí také (PDF jsou v `.
 ## Licence
 
 MIT – viz [LICENSE](LICENSE).
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
